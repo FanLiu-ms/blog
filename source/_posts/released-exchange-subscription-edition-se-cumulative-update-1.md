@@ -26,7 +26,7 @@ Exchange SE CU1 用の新しいプロダクト キーが必要となるのは、
 - Exchange 2019 または Exchange SE RTM (現在 Standard または Enterprise のキーを使用している場合) から Exchange CU1 以降へのインプレース アップグレード
 - Exchange SE CU1 以降の新規インストール
 
-新しいプロダクト キーに関するドキュメントと、プロダクト キーのの入手場所については、[Exchange Server SE CU1 プロダクト キーへのアップグレード](https://learn.microsoft.com/Exchange/plan-and-deploy/upgrade-to-exchange-server-se-cu1)を参照してください。
+新しいプロダクト キーに関するドキュメントと、プロダクト キーの入手場所については、[Exchange Server SE CU1 プロダクト キーへのアップグレード](https://learn.microsoft.com/Exchange/plan-and-deploy/upgrade-to-exchange-server-se-cu1)を参照してください。
 
 #### サーバーの前提条件の最新化
 
