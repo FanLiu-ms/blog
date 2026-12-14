@@ -28,7 +28,7 @@ Microsoft は、以下の製品で見つかった脆弱性に対応するセキ�
 
 ### 重要: Windows Server と .NET の更新プログラムも確認してインストールしてください
 
-オンプレミス環境を完全に最新の状態に保つために、Windows Server の更新プログラムも定期的にインストールしてください。たとえば、2026 年 12 月のリリース サイクルでは、Exchange に影響する可能性がある Windows Server の脆弱性を説明する CVE ([CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)) と、すべての Exchange サーバーにインストールすべき .NET の更新プログラム (詳細は [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) を参照)、および IIS の更新プログラム (詳細は [CVE-2026-105519] (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) を参照) があります。
+オンプレミス環境を完全に最新の状態に保つために、Windows Server の更新プログラムも定期的にインストールしてください。たとえば、2026 年 12 月のリリース サイクルでは、Exchange に影響する可能性がある Windows Server の脆弱性を説明する CVE ([CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)) と、すべての Exchange サーバーにインストールすべき .NET の更新プログラム (詳細は [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) を参照)、および IIS の更新プログラム (詳細は [CVE-2026-105519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) を参照) があります。
 
 ### 更新プログラムのインストール
 
